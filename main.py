@@ -3,7 +3,7 @@ import streamlit as st
 from langchain.chat_models import init_chat_model
 load_dotenv()
 import os
-os.environ['GROQ_API_KEY']=os.getenv("GROQ_API_KEY")
+#os.environ['GROQ_API_KEY']=os.getenv("GROQ_API_KEY")
 
 # streamlit page setup 
 st.set_page_config(
